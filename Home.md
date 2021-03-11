@@ -5,4 +5,4 @@ Welcome to the specs wiki!
 
 # Personal Specs
 
-- [GreyCode]
+- (GreyCode)[GreyCode]
