@@ -1,6 +1,6 @@
-# The Fox, The Cabbage and the Goat
+# The Wolf, Goat & Cabbage Problem
 
-I was discussing my DieHard spec with a friend, and he shared with me a folklore puzzle called [The Wolf, Goal & Cabbage Problem](https://en.wikipedia.org/wiki/Wolf,_goat_and_cabbage_problem). It felt similar enough to sretch my DieHard model into this problem space. 
+I was discussing my DieHard spec with a friend, and he shared with me a folklore puzzle called [The Wolf, Goat & Cabbage Problem](https://en.wikipedia.org/wiki/Wolf,_goat_and_cabbage_problem). It felt similar enough to sretch my DieHard model into this problem space. 
 
 # Unsorted Notes
 
@@ -13,7 +13,7 @@ Comes to a river, Boat can only carry one item and himself.
 > Wolf eats the goat.
 > Goat eats the cabbage.
 
-Hoes does everony cross?
+How does everone cross?
 
 [the Spec](https://github.com/JeremyLWright/specs/blob/26697b077183afe96e689b0578d5107ca9e4d60a/algorithm/FoxCabbageGoat/FoxCabbageGoat.tla)
 
