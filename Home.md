@@ -1,7 +1,8 @@
 Welcome to the specs wiki!
 
 # Study Group Notes
-- [2021.03.11](StudyGroup-2021.03.11)
+- [2021.03.05](Study-Group-2021.03.05)
+- [2021.03.12](Study-Group-2021.03.12)
 
 # Hyperbook Notes
 
