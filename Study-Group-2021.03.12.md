@@ -11,9 +11,9 @@ Proposed by my friend, I started trying to use my Diehard specification as the b
 Following links I found the [L∃∀N](http://leanprover.github.io/) community, and specifically the mathematician [Kevin Buzzard](http://wwwf.imperial.ac.uk/~buzzard/). Lean is a theorum proof assistant in the vein of Coq and Isabel. LEAN attempts to reduce all software down to axioms.
 
 - Definition
- - Axiom
-  - Lemma
-   - Theorem
+    - Axiom
+        - Lemma
+            - Theorem
 
 I'm curious how TLAPS interacts or differs from LEAN. 
 
