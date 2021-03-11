@@ -2,7 +2,9 @@
 
 ## Concurrency vs Parallelism
 
-?Why is parallelism more simple than concurrency? My opinion is that parallelism is more simple that concurrency because parallelism typically reduces sharing of state in order to split up the work to be completed in a shorter amount of wall-clock time. Concurrency however is intentionally sharing of state to allow progress toward some goal. 5 people doing something together has more over head than 5 people doing 5 separate parts. 
+### Why is parallelism more simple than concurrency? 
+
+My opinion is that parallelism is more simple that concurrency because parallelism typically reduces sharing of state in order to split up the work to be completed in a shorter amount of wall-clock time. Concurrency however is intentionally sharing of state to allow progress toward some goal. 5 people doing something together has more over head than 5 people doing 5 separate parts. 
 
 # Follow-up (Homework)
 
