@@ -6,6 +6,7 @@
 > - The theorems mathematicians prove are very different from what we are
 > proving. Mathematical theorems are usually deep, being based on knowledge that has been developed over centuries. Our theorems are shallow but
 > wide. 
+
 What does this mean? Shallow but wide?
 
 > They generally use only simple mathematics, but require checking
@@ -54,6 +55,8 @@ What does this mean? Shallow but wide?
 > invariantly true.
 
 What would the TLAPS vs the LEAN specification of this protocol be?
+- [Original Paper](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.434.4637&rep=rep1&type=pdf)
+- [Formal Specification](https://www.researchgate.net/profile/Pamela-Zave/publication/267830605_Lightweight_Verification_of_Network_Protocols_The_Case_of_Chord/links/56eaf9fb08aeb65d75938b95/Lightweight-Verification-of-Network-Protocols-The-Case-of-Chord.pdf)
 
 > Chord is quite well known. A web search on its title yields many thousands
 > of references. The paper won a SIGCOMM Test of Time Award in 2011. Yet,

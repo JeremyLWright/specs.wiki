@@ -21,6 +21,27 @@ There is an open source course: [Logic and Proof](https://leanprover.github.io/l
 
 ## 2021.03.11
 
+Implemented [Euclid's Algorithm](https://github.com/JeremyLWright/specs/blob/algorithm/max/algorithm/GCD/Euclid.tla). Ran full model, and checked for correctness and termination (without the presence of stuttering).
+
+Tuples are defined with the << >>. These aren't "sets" as I thought originally.
+
+> a temporal formula is a predicate on a behavior.
+
+Thwo kinds of properties: Safety and Liveness.
+
+1. If the algorithm terminates, then x = y = GCD(M,N). This is a safety property.
+1. The algorithm terminates. This is a liveness property.
+
+In this case correctness depends on both safety and liveness. 
+
+Int is not enumerable (since it is infinite). Thus we override Int to be a range sane *for our specific purpose*. In this case, specific purpose means, within the scope of the given Model. We can define different models to attack different aspects of the specification. 
+
+> Elegance of mathematics comes at a high price of execution efficiency. However, checking *all model behaviors* is better than checking *randomly choosen" implementation behavors. 
+
+Here the *randomly choosen* stresses the nature of unit-testing and in the presence of a lack of full branch coverage, some behaviors are not evaluated. 
+
+> For single process applications we only care about the answer and not what delineates a step.
+
 [Chapter 10 - Proof Track](Chapter-10-Proof-Track) 
 
 
