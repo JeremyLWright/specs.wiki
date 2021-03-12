@@ -19,6 +19,10 @@ I'm curious how TLAPS interacts or differs from LEAN.
 
 There is an open source course: [Logic and Proof](https://leanprover.github.io/logic_and_proof/introduction.html)
 
+## 2021.03.11
+
+[Chapter 10 - Proof Track](Chapter-10-Proof-Track) 
+
 
 # Discussion 
 
