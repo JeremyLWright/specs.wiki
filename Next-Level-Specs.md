@@ -1,1 +1,2 @@
 - Karger's Algorithm
+- 7 Bridges of Königsberg
