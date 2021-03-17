@@ -1,0 +1,12 @@
+# Reading Notes
+
+Configuring VS Code toolbox
+- https://marketplace.visualstudio.com/items?itemName=BRBoer.vsc-conceal
+- https://marketplace.visualstudio.com/items?itemName=alygin.vscode-tlaplus
+
+I tried the ligatures and [conceal](https://marketplace.visualstudio.com/items?itemName=BRBoer.vsc-conceal) with [Alex's Configuration](https://github.com/alygin/vscode-tlaplus/discussions/198) features. I felt the source was lying to me ([a related opinion](https://github.com/source-foundry/Hack/issues/35#issuecomment-136243038). It reminded me of [confluenza's](https://www.atlassian.com/software/confluence) editor that transformed wiki text in real-time. It makes the cursor behave weird and I don't think its something I personally could get used to. Similarly, I don't like editors who render markdown in real-time either. 
+
+# Discussion 
+
+
+# Follow-up (Homework)
