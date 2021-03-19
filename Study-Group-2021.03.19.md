@@ -16,6 +16,10 @@ Reference: https://stackoverflow.com/questions/59101827/how-can-i-set-constants-
 
 [Original](https://twitter.com/martinkl/status/1327025979454263297)
 CRDT ≜ [Conflict Free Replicated Datatype](https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type)
+
+
+Interesting link while researching CRDTs: https://www.infoq.com/articles/cap-twelve-years-later-how-the-rules-have-changed/
+
 # Discussion 
 
 
