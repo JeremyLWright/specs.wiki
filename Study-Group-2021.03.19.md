@@ -12,6 +12,10 @@ TLC has a limited understand of TLA+ syntax. Thus to use the TLC checker outside
 
 Reference: https://stackoverflow.com/questions/59101827/how-can-i-set-constants-in-tla-configuration-file-when-using-vs-code
 
+## Alex's CRDT
+
+[Original](https://twitter.com/martinkl/status/1327025979454263297)
+CRDT ≜ [Conflict Free Replicated Datatype](https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type)
 # Discussion 
 
 
